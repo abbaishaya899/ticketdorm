@@ -1,0 +1,198 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html{
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+body {
+  font-size: 1.6rem;
+}
+
+a {
+  text-decoration: none;
+}
+
+
+
+/* hero section CSS */
+.home-hero-section {
+  width: 100%;
+  height: 100vh;
+  background-image: linear-gradient(180deg, #0000002f), url(assets/hero.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  flex-direction: column;
+  padding: 0 88px;
+  color: #fff;
+  font-family: "Roboto Serif", sans-serif;
+  & .hero-heading {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+  }
+  & .sub-text {
+    font-size: 1.5rem;
+    font-weight: 500;
+    margin-bottom: 2rem;
+  }
+
+  & .btn {
+    padding: 24px;
+    border: none;
+    background: #cb00e3;
+    color: #fff;
+    font-size: 1rem;
+    font-family: Montserrat, sans-serif;
+    border-radius: 100px;
+    outline: none;
+    font-weight: 500;
+  }
+}
+
+
+
+.hero-search-box{
+  display: none;
+}
+
+/* find events section */
+.find-event-section {
+  width: 100%;
+  height: 75vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.find-event-section h2 {
+  font-size: 4rem;
+  margin-bottom: 48px;
+  background-image: url(assets/text-clip-background-image-C7ZZyvjY.jpg);
+  background-size: cover;
+  background-position: center;
+  color: transparent;
+  background-clip: text;
+  -webkit-background-clip: text;
+  font-family: inter, sans-serif;
+  font-weight: bold;
+}
+
+.find-event-section button {
+  padding: 1rem 4rem;
+  border: 1px solid #cb00e3;
+  border-radius: 100px;
+  font-family: Montserrat, sans-serif;
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: #000;
+  background: transparent;
+}
+
+.tips-section {
+  background: linear-gradient(180deg, #030A55 0%, #020B6D 100%), linear-gradient(297.05deg, rgba(203, 0, 227, 0.4) 0%, rgba(61, 0, 68, 0.4) 100%);
+  color: #fff;
+  padding: 112px 88px;
+}
+
+.tips-section .tips-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: "Roboto Serif";
+  gap: 4rem;
+}
+
+.tips-section .tips-card .left-side,
+.tips-section .tips-card .right-side {
+  width: 50%;
+}
+
+.card-margin {
+  margin-bottom: 112px;
+}
+
+.tips-section .tips-card .left-side h1 {
+  font-size: 32px;
+  margin-bottom: 24px;
+}
+
+.tips-section .tips-card .left-side p {
+  font-size: 24px;
+  text-align: justify;
+  line-height: 2rem;
+}
+
+.tips-section .tips-card .right-side img {
+  width: 500px;
+  border-radius: 5px;
+}
+
+/* sell tickets section */
+
+.sell-ticket-section {
+  width: 100%;
+  height: 90vh;
+  background-image: linear-gradient(#3d3d3d7a), url(assets/sell-ticket-effortlessly-image-BsFl2B5L.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.sell-ticket-section .text-section {
+  width: 50%;
+  height: 100%;
+  padding: 25px 88px;
+  background: #cb00e380;
+  font-family: "Roboto Serif", sans-serif;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.sell-ticket-section .text-section h1 {
+  font-size: 32px;
+  margin-bottom: 24px;
+}
+
+.sell-ticket-section .text-section p {
+  font-size: 24px;
+  text-align: justify;
+}
+
+/* get started section CSS */
+.get-started-section {
+  width: 100%;
+  background: #cb00e3;
+  padding: 100px 88px;
+  text-align: center;
+  color: #fff;
+}
+
+.get-started-section h1 {
+  font-family: "Roboto Serif", sans-serif;
+  font-size: 4rem;
+  margin-bottom: 24px;
+}
+
+.get-started-section button {
+  padding: 16px 40px;
+  border-radius: 100px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  font-family: Montserrat, sans-serif;
+  background: #000;
+  color: #fff;
+}
+

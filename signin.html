@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign In-TicketDorm</title>
+    <link rel="stylesheet" href="auth.css" />
+    <link rel="stylesheet" href="responsiveauth.css">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <!--left sign in form-->
+
+    <div class="container">
+      <!-- <h3>TicketDorm</h3> -->
+      <div class="left-container">
+        <div class="nav-wrapper">
+          <div class="icon-box">
+            <i class="fa-solid fa-chevron-left"></i>
+          </div>
+          <p>TicketDorm</p>
+        </div>
+
+        <form action="#">
+          <h1>Sign In</h1>
+          <label for="email">Email</label>
+          <input type="text" placeholder="Enter your email ID" />
+          <label for="password">Password</label>
+          <div class="password-wrapper">
+            <input type="password" placeholder="Enter your password" />
+            <i class="fa-solid fa-eye-slash"></i>
+          </div>
+          <div class="action-wrapper">
+            <div class="remember">
+              <input type="checkbox" />
+              <label for="checkbox">Remember me</label>
+            </div>
+            <a href="#" class="forgot">Forgot Password?</a>
+          </div>
+
+          <button type="submit">Sign In</button>
+          <p class="form-prompt">Don't have an account?<a href="signup.html">Sign Up</a></p>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up-TicketDorm</title>
+    <link rel="stylesheet" href="auth.css" />
+    <link rel="stylesheet" href="responsiveauth.css">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <!--left sign in form-->
+
+    <div class="container">
+      <!-- <h3>TicketDorm</h3> -->
+      <div class="left-container">
+        <div class="nav-wrapper">
+          <div class="icon-box">
+            <i class="fa-solid fa-chevron-left"></i>
+          </div>
+          <p>TicketDorm</p>
+        </div>
+
+
+        <form action="#">
+          <h1>Sign Up</h1>
+          <label for="firstname">First name</label>
+          <input type="text" placeholder="Enter your name" id="firstname"/>
+
+          <label for="lastname">Last name</label>
+          <input type="text" placeholder="Last name" id="lastname"/>
+
+          <label for="email">Email</label>
+          <input type="text" placeholder="Enter your email ID" id="email"/>
+
+          <label for="password">Password</label>
+          <div class="password-wrapper">
+            <input type="password" placeholder="Enter your password" />
+            <i class="fa-solid fa-eye-slash"></i>
+          </div>
+          
+          <div class="strength-check">
+            <div class="strength-meter">
+              <div class="level">
+                <span class="weak bar"></span>
+                <span class="text">Weak</span>
+              </div>
+              <div class="level">
+                <span class="medium bar"></span>
+                <span class="text">Medium</span>
+              </div>
+              <div class="level">
+                <span class="strong bar"></span>
+                <span class="text">Strong</span>
+              </div>
+              <div class="level">
+                <span class="very-strong bar"></span>
+                <span class="text">Very Strong</span>
+              </div>
+            </div>
+            <p>Use 8 or more characters with a mix of letters, numbers and symbols</p>
+          </div>
+
+          <label for="confirmpassword">Confirm Password</label>
+          <div class="password-wrapper">
+            <input type="password" placeholder="Confirm password" id="confirmpassword"/>
+            <i class="fa-solid fa-eye-slash"></i>
+          </div>
+          <div class="action-wrapper">
+            <div class="remember">
+              <input type="checkbox" />
+              <label for="checkbox">Remember me</label>
+            </div>
+          </div>
+
+          <button type="submit">Sign Up</button>
+          <p class="form-prompt">Already have an account?<a href="signin.html">Sign In</a></p>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
